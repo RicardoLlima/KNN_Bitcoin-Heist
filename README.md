@@ -6,11 +6,6 @@ A machine learning project to classify Bitcoin transactions as legitimate or pot
 
 This project analyses Bitcoin transactions to detect patterns linked with ransomware activity. By training on transaction data, it classifies addresses as either legitimate or associated with ransomware. A user-friendly GUI enables manual input and instant classification.
 
-## Installation
-In a GitHub README file, you typically mention the `requirements.txt` to guide users on how to set up the environment and install the necessary dependencies for the project. Here's how you can structure the section in the README:
-
----
-
 ## Requirements
 
 To run this project, you'll need to install the required dependencies. You can do this easily by using the `requirements.txt` file provided in the repository.
